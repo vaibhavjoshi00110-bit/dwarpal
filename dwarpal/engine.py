@@ -111,7 +111,7 @@ def scan(data, path="input", depth=0, use_decoding=True, outside=False, menu=Non
     elif magic == "pe":
         r.kind, r.needs_review = "windows-program", True
         r.notes.append("Windows program: outside this tool's analysis")
-    elif desktop.looks_like_launcher(data) or name.endswith(".desktop"):
+    elif desktop.looks_like_launcher(data, name) or name.endswith(".desktop"):
         _launcher(r, data, name, use_decoding, outside, menu, use_model)
     elif _is_tar(data):
         _tar(r, data, path, depth, use_decoding, outside, menu)

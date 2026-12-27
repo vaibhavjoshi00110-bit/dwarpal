@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "dwarpal"
-version = "0.3.0"
+version = "0.3.1"
 description = "Offline gatekeeper for files entering Linux desktops"
 license = {text = "GPL-3.0-or-later"}
 requires-python = ">=3.9"

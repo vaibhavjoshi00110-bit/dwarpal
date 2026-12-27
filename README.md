@@ -22,6 +22,8 @@ The `Exec` line downloads a script and runs it. Attackers have
 
 ## Try it
 
+New here? Follow the [step-by-step guide](docs/GUIDE.md).
+
 You need Python 3.9 or newer. Nothing else.
 
 ```

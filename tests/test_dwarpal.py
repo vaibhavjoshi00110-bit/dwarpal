@@ -217,3 +217,15 @@ def test_model_ignores_things_an_attacker_can_copy():
     b = launcher("sh ./x", name="Totally Normal", icon="gimp", after="Categories=Office;\nComment=Hello\n")
     pick = lambda r: [f.evidence for f in r.findings if f.rule == "UNUSUAL"]
     assert pick(engine.scan(a, "a.desktop")) == pick(engine.scan(b, "a.desktop"))
+
+
+def test_a_page_that_quotes_a_launcher_is_text():
+    quoted = b"# Notes\n\nA bad shortcut looks like this:\n\n" + launcher(FETCH)
+    assert engine.scan(quoted, "README.md", outside=True).verdict == "ALLOW"
+    # the same bytes under a launcher's name are still judged as a launcher
+    assert engine.scan(quoted, "notes.desktop", outside=True).verdict == "BLOCK"
+
+
+def test_a_launcher_without_the_extension_is_still_caught():
+    for lead in (b"", b"\n\n", b"# comment\n" * 500, b"\xef\xbb\xbf"):
+        assert engine.scan(lead + launcher(FETCH), "Meeting_Notice.pdf", outside=True).verdict == "BLOCK"

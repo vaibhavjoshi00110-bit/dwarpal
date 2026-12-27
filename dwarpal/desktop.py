@@ -21,8 +21,13 @@ class Launcher:
         return [v for k, v in self.keys.items() if k.split("[")[0] in ("Name", "GenericName")]
 
 
-def looks_like_launcher(data):
-    return re.search(rb"^\s*\[Desktop Entry\]", data, re.M) is not None
+def looks_like_launcher(data, name=""):
+    """A file named .desktop counts even when junk comes first. Under any other
+    name a desktop only starts it when the group opens the file, so a text page
+    that quotes a launcher is not one."""
+    if name.lower().endswith(".desktop"):
+        return re.search(rb"^\s*\[Desktop Entry\]", data, re.M) is not None
+    return re.match(rb"(?:\xef\xbb\xbf)?(?:[ \t]*(?:#[^\n]*)?\r?\n)*[ \t]*\[Desktop Entry\]", data) is not None
 
 
 def _unescape(value):
@@ -32,7 +37,7 @@ def _unescape(value):
 
 def parse(data):
     out = Launcher(size=len(data))
-    text = data.decode("utf-8", "replace")
+    text = data.decode("utf-8-sig", "replace")
     m = re.search(r"^\s*\[Desktop Entry\]", text, re.M)
     out.lead_bytes = len(text[:m.start()].encode()) if m else 0
     group = ""
