@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Application
+Name=Office Notice
+Icon=text-html
+Exec=xdg-open https://files.example/notice.html
+Terminal=false
