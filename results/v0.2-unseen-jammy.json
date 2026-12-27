@@ -1,0 +1,170 @@
+{
+ "packages": 1500,
+ "unique_files": {
+  "script": 221,
+  "launcher": 1531
+ },
+ "review": {
+  "script": 8,
+  "launcher": 0
+ },
+ "block": {
+  "script": 0,
+  "launcher": 0
+ },
+ "launcher_flag_rate_upper95_percent": 0.195,
+ "baseline_launchers_flagged": {
+  "shell -c rule": 5,
+  "tool keyword rule": 0,
+  "document name rule": 0
+ },
+ "positive_model_launchers_flagged": 40,
+ "positive_model_reasons": {
+  "unusual argument PATH": 12,
+  "xdg-open can run or fetch anything": 6,
+  "exo-open can run or fetch anything": 4,
+  "sh can run or fetch anything": 3,
+  "pkexec can run or fetch anything": 2,
+  "bash can run or fetch anything": 2,
+  "mono can run or fetch anything": 2,
+  "dbus-send can run or fetch anything": 1,
+  "fish can run or fetch anything": 1,
+  "PATH is not in a system folder": 1,
+  "java can run or fetch anything": 1,
+  "wine can run or fetch anything": 1
+ },
+ "flagged": [
+  [
+   "REVIEW",
+   35,
+   "autorandr",
+   "/usr/bin/autorandr",
+   [
+    [
+     "DECODER",
+     "unhexlify"
+    ],
+    [
+     "HIDDEN-PATH",
+     "~/.a"
+    ]
+   ]
+  ],
+  [
+   "REVIEW",
+   45,
+   "epoptes-client",
+   "/usr/sbin/epoptes-client",
+   [
+    [
+     "REMOTE-CTRL",
+     "socat -T 60 \"openssl-connect:$SERVER:$PORT,$cert_param,inter"
+    ],
+    [
+     "SHELL",
+     "bash -c"
+    ]
+   ]
+  ],
+  [
+   "REVIEW",
+   45,
+   "gscan2pdf",
+   "/usr/bin/gscan2pdf",
+   [
+    [
+     "HIDDEN-PATH",
+     "$HOME/.g"
+    ],
+    [
+     "INSTALLS",
+     "sudo dpkg -i"
+    ]
+   ]
+  ],
+  [
+   "REVIEW",
+   45,
+   "wifi-qr",
+   "/usr/bin/wifi-qr",
+   [
+    [
+     "DECOY",
+     "xdg-open \"$"
+    ],
+    [
+     "HIDDEN-PATH",
+     "/tmp/"
+    ],
+    [
+     "SHELL",
+     "eval"
+    ]
+   ]
+  ],
+  [
+   "REVIEW",
+   30,
+   "yade",
+   "/usr/bin/yade-double-batch",
+   [
+    [
+     "DECODER",
+     "b64decode"
+    ],
+    [
+     "SHELL",
+     "eval"
+    ]
+   ]
+  ],
+  [
+   "REVIEW",
+   30,
+   "yade",
+   "/usr/bin/yade-float128-batch",
+   [
+    [
+     "DECODER",
+     "b64decode"
+    ],
+    [
+     "SHELL",
+     "eval"
+    ]
+   ]
+  ],
+  [
+   "REVIEW",
+   30,
+   "yade",
+   "/usr/bin/yade-longdouble-batch",
+   [
+    [
+     "DECODER",
+     "b64decode"
+    ],
+    [
+     "SHELL",
+     "eval"
+    ]
+   ]
+  ],
+  [
+   "REVIEW",
+   30,
+   "yade",
+   "/usr/bin/yade-mpfr150-batch",
+   [
+    [
+     "DECODER",
+     "b64decode"
+    ],
+    [
+     "SHELL",
+     "eval"
+    ]
+   ]
+  ]
+ ]
+}

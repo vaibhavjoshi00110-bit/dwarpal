@@ -1,0 +1,191 @@
+{
+ "packages": 1650,
+ "unique_files": {
+  "launcher": 5256,
+  "script": 754
+ },
+ "review": {
+  "launcher": 0,
+  "script": 7
+ },
+ "block": {
+  "launcher": 0,
+  "script": 2
+ },
+ "launcher_flag_rate_upper95_percent": 0.057,
+ "baseline_launchers_flagged": {
+  "shell -c rule": 20,
+  "tool keyword rule": 0,
+  "document name rule": 0
+ },
+ "flagged": [
+  [
+   "REVIEW",
+   35,
+   "aerc",
+   "/usr/bin/carddav-query",
+   [
+    [
+     "DOWNLOAD",
+     "urlopen"
+    ],
+    [
+     "HIDDEN-PATH",
+     "~/.c"
+    ]
+   ]
+  ],
+  [
+   "REVIEW",
+   35,
+   "autorandr",
+   "/usr/bin/autorandr",
+   [
+    [
+     "DECODER",
+     "fromhex"
+    ],
+    [
+     "HIDDEN-PATH",
+     "~/.a"
+    ]
+   ]
+  ],
+  [
+   "REVIEW",
+   40,
+   "ayatana-settings",
+   "/usr/bin/ayatana-settings",
+   [
+    [
+     "HIDDEN-PATH",
+     "~/.c"
+    ],
+    [
+     "PERSIST",
+     ".config/autostart/"
+    ]
+   ]
+  ],
+  [
+   "REVIEW",
+   30,
+   "calamares-settings-debian",
+   "/usr/bin/add-calamares-desktop-icon",
+   [
+    [
+     "TRUST-BYPASS",
+     "metadata::trusted"
+    ]
+   ]
+  ],
+  [
+   "BLOCK",
+   65,
+   "ding",
+   "/usr/bin/ding",
+   [
+    [
+     "DOWNLOAD",
+     "urlOpen"
+    ],
+    [
+     "FETCH-RUN",
+     "eval"
+    ],
+    [
+     "SHELL",
+     "eval"
+    ]
+   ]
+  ],
+  [
+   "REVIEW",
+   55,
+   "grass-core",
+   "/usr/bin/grass",
+   [
+    [
+     "DEFENCE-OFF",
+     "history -c"
+    ],
+    [
+     "HIDDEN-PATH",
+     "~/.a"
+    ],
+    [
+     "SHELL",
+     "eval"
+    ]
+   ]
+  ],
+  [
+   "REVIEW",
+   45,
+   "lyricue",
+   "/usr/bin/lyricue",
+   [
+    [
+     "DECOY",
+     "xdg-open \" . $"
+    ],
+    [
+     "HIDDEN-PATH",
+     "~/.l"
+    ],
+    [
+     "SHELL",
+     "eval"
+    ]
+   ]
+  ],
+  [
+   "REVIEW",
+   30,
+   "printer-driver-foo2zjs-common",
+   "/usr/bin/printer-profile",
+   [
+    [
+     "DECOY",
+     "evince $"
+    ],
+    [
+     "SHELL",
+     "eval"
+    ]
+   ]
+  ],
+  [
+   "BLOCK",
+   100,
+   "winetricks",
+   "/usr/bin/winetricks",
+   [
+    [
+     "DECOY",
+     "libreoffice\" \"$"
+    ],
+    [
+     "DOWNLOAD",
+     "aria2c condenses the json (https:"
+    ],
+    [
+     "FETCH-RUN",
+     "chmod +x"
+    ],
+    [
+     "HIDDEN-PATH",
+     "${HOME}/.l"
+    ],
+    [
+     "RAW-IP",
+     "ftp://94.79.56.169"
+    ],
+    [
+     "SHELL",
+     "sh -c"
+    ]
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dwarpal"
+version = "0.3.0"
+description = "Offline gatekeeper for files entering Linux desktops"
+license = {text = "GPL-3.0-or-later"}
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+dwarpal = "dwarpal.cli:main"
+
+[tool.setuptools]
+packages = ["dwarpal"]
+
+[tool.setuptools.package-data]
+dwarpal = ["model.json"]

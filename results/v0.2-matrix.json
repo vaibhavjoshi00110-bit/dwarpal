@@ -1,0 +1,101 @@
+{
+ "samples": 336,
+ "counts": {
+  "dwarpal blocked": 336,
+  "dwarpal flagged": 336,
+  "dwarpal url recovered": 312,
+  "no decoding blocked": 324,
+  "no decoding flagged": 336,
+  "no decoding url recovered": 24,
+  "shell -c rule flagged": 336,
+  "tool keyword rule flagged": 264,
+  "document name rule flagged": 168,
+  "plain search url recovered": 24
+ },
+ "by_hiding_method": {
+  "none": {
+   "n": 24,
+   "blocked": 24,
+   "blocked_without_decoding": 24,
+   "url_recovered": 24
+  },
+  "base64": {
+   "n": 24,
+   "blocked": 24,
+   "blocked_without_decoding": 24,
+   "url_recovered": 24
+  },
+  "base64 twice": {
+   "n": 24,
+   "blocked": 24,
+   "blocked_without_decoding": 24,
+   "url_recovered": 24
+  },
+  "base64-hex-base64": {
+   "n": 24,
+   "blocked": 24,
+   "blocked_without_decoding": 24,
+   "url_recovered": 24
+  },
+  "hex": {
+   "n": 24,
+   "blocked": 24,
+   "blocked_without_decoding": 24,
+   "url_recovered": 24
+  },
+  "gzip": {
+   "n": 24,
+   "blocked": 24,
+   "blocked_without_decoding": 24,
+   "url_recovered": 24
+  },
+  "bzip2": {
+   "n": 24,
+   "blocked": 24,
+   "blocked_without_decoding": 24,
+   "url_recovered": 24
+  },
+  "xz": {
+   "n": 24,
+   "blocked": 24,
+   "blocked_without_decoding": 24,
+   "url_recovered": 24
+  },
+  "base32": {
+   "n": 24,
+   "blocked": 24,
+   "blocked_without_decoding": 24,
+   "url_recovered": 24
+  },
+  "reversed": {
+   "n": 24,
+   "blocked": 24,
+   "blocked_without_decoding": 24,
+   "url_recovered": 24
+  },
+  "variables": {
+   "n": 24,
+   "blocked": 24,
+   "blocked_without_decoding": 24,
+   "url_recovered": 24
+  },
+  "command substitution": {
+   "n": 24,
+   "blocked": 24,
+   "blocked_without_decoding": 15,
+   "url_recovered": 24
+  },
+  "escapes": {
+   "n": 24,
+   "blocked": 24,
+   "blocked_without_decoding": 21,
+   "url_recovered": 24
+  },
+  "AES (openssl)": {
+   "n": 24,
+   "blocked": 24,
+   "blocked_without_decoding": 24,
+   "url_recovered": 0
+  }
+ }
+}

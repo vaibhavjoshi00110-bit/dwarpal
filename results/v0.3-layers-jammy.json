@@ -1,0 +1,23 @@
+{
+ "launchers": 1531,
+ "layers": {
+  "rules": {
+   "flagged": 0,
+   "blocked": 0,
+   "percent": 0.0,
+   "upper95_percent": 0.2
+  },
+  "rules + model": {
+   "flagged": 6,
+   "blocked": 0,
+   "percent": 0.39,
+   "upper95_percent": 0.77
+  },
+  "all layers": {
+   "flagged": 40,
+   "blocked": 6,
+   "percent": 2.61,
+   "upper95_percent": 3.39
+  }
+ }
+}

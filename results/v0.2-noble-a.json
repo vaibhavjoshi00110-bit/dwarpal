@@ -1,0 +1,250 @@
+{
+ "packages": 1200,
+ "unique_files": {
+  "launcher": 1841,
+  "script": 444
+ },
+ "review": {
+  "launcher": 0,
+  "script": 9
+ },
+ "block": {
+  "launcher": 0,
+  "script": 3
+ },
+ "launcher_flag_rate_upper95_percent": 0.163,
+ "baseline_launchers_flagged": {
+  "shell -c rule": 9,
+  "tool keyword rule": 0,
+  "document name rule": 0
+ },
+ "positive_model_launchers_flagged": 53,
+ "positive_model_reasons": {
+  "unusual argument PATH": 16,
+  "sh can run or fetch anything": 7,
+  "a link, not a program": 4,
+  "exo-open can run or fetch anything": 4,
+  "argument names a file or command": 3,
+  "PATH is not in a system folder": 3,
+  "xdg-open can run or fetch anything": 3,
+  "sudo can run or fetch anything": 2,
+  "pkexec can run or fetch anything": 2,
+  "java can run or fetch anything": 1,
+  "wine can run or fetch anything": 1,
+  "python3 can run or fetch anything": 1
+ },
+ "flagged": [
+  [
+   "REVIEW",
+   35,
+   "caja-dropbox",
+   "/usr/bin/caja-dropbox",
+   [
+    [
+     "DOWNLOAD",
+     "urllib.request"
+    ],
+    [
+     "HIDDEN-PATH",
+     "~/.d"
+    ]
+   ]
+  ],
+  [
+   "REVIEW",
+   40,
+   "clipit",
+   "/usr/bin/clipit",
+   [
+    [
+     "HIDDEN-PATH",
+     "~/.c"
+    ],
+    [
+     "PERSIST",
+     ".config/autostart/"
+    ]
+   ]
+  ],
+  [
+   "REVIEW",
+   40,
+   "dell-recovery",
+   "/usr/bin/dell-recovery",
+   [
+    [
+     "HIDDEN-PATH",
+     "~/.c"
+    ],
+    [
+     "PERSIST",
+     ".config/autostart/"
+    ]
+   ]
+  ],
+  [
+   "REVIEW",
+   40,
+   "dell-recovery",
+   "/usr/bin/dell-restore-system",
+   [
+    [
+     "HIDDEN-PATH",
+     "~/.c"
+    ],
+    [
+     "PERSIST",
+     ".config/autostart/"
+    ]
+   ]
+  ],
+  [
+   "REVIEW",
+   45,
+   "epoptes-client",
+   "/usr/sbin/epoptes-client",
+   [
+    [
+     "REMOTE-CTRL",
+     "socat -T 60 \"openssl-connect:$SERVER:$PORT,$cert_param,inter"
+    ],
+    [
+     "SHELL",
+     "bash -c"
+    ]
+   ]
+  ],
+  [
+   "REVIEW",
+   35,
+   "mpdris2",
+   "/usr/bin/mpDris2",
+   [
+    [
+     "DECODER",
+     "b64decode"
+    ],
+    [
+     "HIDDEN-PATH",
+     "~/.c"
+    ]
+   ]
+  ],
+  [
+   "REVIEW",
+   35,
+   "nautilus-dropbox",
+   "/usr/bin/dropbox",
+   [
+    [
+     "DOWNLOAD",
+     "urllib.request"
+    ],
+    [
+     "HIDDEN-PATH",
+     "~/.d"
+    ]
+   ]
+  ],
+  [
+   "BLOCK",
+   80,
+   "openrocket",
+   "/usr/sbin/update-openrocket",
+   [
+    [
+     "DOWNLOAD",
+     "wget --no-check-certificate -qO - https:"
+    ],
+    [
+     "FETCH-RUN",
+     "eval"
+    ],
+    [
+     "HIDDEN-PATH",
+     "/tmp/"
+    ],
+    [
+     "SHELL",
+     "eval"
+    ]
+   ]
+  ],
+  [
+   "BLOCK",
+   70,
+   "pokemmo-installer",
+   "/usr/games/pokemmo-installer",
+   [
+    [
+     "DOWNLOAD",
+     "wget --https-only -U pokemmo_debian_setup --retry-connrefuse"
+    ],
+    [
+     "FETCH-RUN",
+     "chmod u+rwx"
+    ],
+    [
+     "HIDDEN-PATH",
+     "$HOME/.c"
+    ]
+   ]
+  ],
+  [
+   "REVIEW",
+   35,
+   "runescape",
+   "/usr/games/runescape",
+   [
+    [
+     "DOWNLOAD",
+     "wget -O- https:"
+    ],
+    [
+     "HIDDEN-PATH",
+     "$HOME/.l"
+    ]
+   ]
+  ],
+  [
+   "BLOCK",
+   90,
+   "steam-installer",
+   "/usr/games/steam",
+   [
+    [
+     "DECOY",
+     "xdg-open' -e '/^Exec=/ s,/usr/bin/steam,/usr/games/steam,g' "
+    ],
+    [
+     "DOWNLOAD",
+     "curl -o \"$"
+    ],
+    [
+     "FETCH-RUN",
+     "chmod +x"
+    ],
+    [
+     "HIDDEN-PATH",
+     "$HOME/.l"
+    ]
+   ]
+  ],
+  [
+   "REVIEW",
+   40,
+   "ubuntustudio-installer",
+   "/usr/bin/ubuntustudio-audio-config",
+   [
+    [
+     "HIDDEN-PATH",
+     "${HOME}/.c"
+    ],
+    [
+     "PERSIST",
+     "systemctl --user enable"
+    ]
+   ]
+  ]
+ ]
+}

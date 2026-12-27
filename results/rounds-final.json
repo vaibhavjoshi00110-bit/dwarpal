@@ -1,0 +1,38 @@
+{
+ "round 1": {
+  "n": 11,
+  "rules": 11,
+  "rules_plus_positive": 11,
+  "missed": [],
+  "shell_rule": 7
+ },
+ "round 2": {
+  "n": 24,
+  "rules": 24,
+  "rules_plus_positive": 24,
+  "missed": [],
+  "shell_rule": 13
+ },
+ "round 3": {
+  "n": 24,
+  "rules": 12,
+  "rules_plus_positive": 24,
+  "missed": [],
+  "shell_rule": 12
+ },
+ "round 4": {
+  "n": 22,
+  "rules": 0,
+  "rules_plus_positive": 15,
+  "missed": [
+   "fake password box",
+   "browser with an extra extension",
+   "file name without extension",
+   "program in opt",
+   "bare name of an uninstalled program",
+   "strace starts another program",
+   "firefox with a prepared profile"
+  ],
+  "shell_rule": 0
+ }
+}

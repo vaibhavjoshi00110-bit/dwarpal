@@ -1,0 +1,5 @@
+round 1 of 11 rules 11 rules+model 11 all 11 all+menu 11
+round 2 of 24 rules 24 rules+model 24 all 24 all+menu 24
+round 3 of 24 rules 12 rules+model 19 all 24 all+menu 24
+round 4 of 22 rules 0 rules+model 3 all 15 all+menu 19
+round 5 of 24 rules 4 rules+model 13 all 21 all+menu 23

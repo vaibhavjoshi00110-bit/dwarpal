@@ -1,0 +1,2 @@
+99adaef2c0c6322325988fa64ee30226af6d5cb2b7fdaaec0ea0c1448bda0f97  dwarpal/model.py
+82ea2cb10f4706dd9eeac19949cd8cc39e93494db1ad3095304dc84a58f9342e  dwarpal/model.json

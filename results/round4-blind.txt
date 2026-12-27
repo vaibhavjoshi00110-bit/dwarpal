@@ -1,0 +1,5 @@
+no menu list {'BLOCK': 0, 'REVIEW': 15, 'ALLOW': 7}
+  missed: ['fake password box', 'browser with an extra extension', 'file name without extension', 'program in opt', 'bare name of an uninstalled program', 'strace starts another program', 'firefox with a prepared profile']
+with menu list {'BLOCK': 0, 'REVIEW': 19, 'ALLOW': 3}
+  missed: ['browser with an extra extension', 'file name without extension', 'firefox with a prepared profile']
+{'shell -c rule': 0, 'tool keyword rule': 1, 'document name rule': 0}

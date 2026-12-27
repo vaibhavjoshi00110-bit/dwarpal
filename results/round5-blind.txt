@@ -1,0 +1,5 @@
+rules only               flagged 4 of 24  blocked 1  missed: ...
+rules + model            flagged 13 of 24  blocked 3  missed: ['curl config file', 'docker with host disk', 'flatpak-spawn host', 'appimage in Downloads', 'opens html smuggling page', 'electron app with inspect port', 'tmux starts a command', 'crontab from file', 'loginctl linger', 'keylogger-like input recording', 'screen capture to share']
+all layers               flagged 21 of 24  blocked 13  missed: ['electron app with inspect port', 'loginctl linger', 'keylogger-like input recording']
+all layers + menu list   flagged 23 of 24  blocked 13  missed: ['electron app with inspect port']
+{'shell -c rule': 3, 'tool keyword rule': 3, 'document name rule': 0}

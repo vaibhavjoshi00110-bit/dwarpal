@@ -1,0 +1,2 @@
+checked 223 {'cron': 3, 'autostart': 160, 'systemd': 60}
+REVIEW 40 /tmp/tmps_xf8ary/etc/xdg/autostart/im-launch.desktop [('SHELL', 'sh -c'), ('UNUSUAL', '97 bits of surprise (normal is under 40); oddest step: APP then ODD')]
