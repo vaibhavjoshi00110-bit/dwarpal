@@ -174,6 +174,7 @@ def test_setup_writes_a_service_the_audit_accepts(tmp_path, monkeypatch):
     tool = tmp_path / "dwarpal.pyz"
     tool.write_bytes(b"x")
     monkeypatch.setattr(sys, "argv", [str(tool)])
+    monkeypatch.setattr(sys, "executable", "/usr/bin/python3")  # the usual system Python
     watch.setup(home=home, start=False)
     assert (home / "dwarpal/dwarpal.pyz").exists()
     unit = home / ".config/systemd/user/dwarpal.service"
