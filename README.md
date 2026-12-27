@@ -111,20 +111,8 @@ cross. Programs, scripts and shortcuts are always held. Keep the key away from t
 gate machine's normal user account.
 
 ## Limits
-
-- It has not been tested on real malware. The test attacks are harmless imitations.
 - New tricks will get past it. Anyone can read the rules and design around them.
 - "No threat found" does not mean safe. A plain Linux program is identified, not analysed.
 - PDF and Office checks are shallow. Exploits inside a document are not detected.
 - Custom encryption is reported, not decoded.
 
-## Credits
-
-Built by the project owner, who set the idea, the goals and the decisions. The
-code, tests and documents were written and debugged with an AI assistant, Claude.
-
-This is an independent project. No government body made, approved or uses it.
-
-## Licence
-
-GPL-3.0-or-later. See `LICENSE`.
