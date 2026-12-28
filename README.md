@@ -47,7 +47,7 @@ Everything runs on your own computer. Dwarpal is one small file and needs only P
 
 [![Scenes from the Dwarpal film. Click to watch it with sound](docs/film.gif)](https://cdn.jsdelivr.net/gh/vaibhavjoshi00110-bit/dwarpal@main/docs/dwarpal-film.mp4)
 
-[Watch the full film with sound](https://cdn.jsdelivr.net/gh/vaibhavjoshi00110-bit/dwarpal@main/docs/dwarpal-film.mp4) (82 seconds), or [download it](https://github.com/vaibhavjoshi00110-bit/dwarpal/raw/main/docs/dwarpal-film.mp4). Some scenes are dramatised.
+[Watch the full film with sound](https://cdn.jsdelivr.net/gh/vaibhavjoshi00110-bit/dwarpal@main/docs/dwarpal-film.mp4) (82 seconds), or [download it](https://github.com/vaibhavjoshi00110-bit/dwarpal/raw/main/docs/dwarpal-film.
 
 ## Quick start
 
@@ -204,7 +204,4 @@ docs/              guide, pictures and film
 Found a trick that gets past Dwarpal, or a good file that it stops? Open an issue
 with the shortcut's text. Replace real web addresses with `files.example` first.
 
-## Licence
 
-Code: GPL-3.0-or-later, see [LICENSE](LICENSE).
-Film footage: Intel IoT DevKit (CC BY 4.0, edited). Film imagery: NASA, USDA NAIP.
