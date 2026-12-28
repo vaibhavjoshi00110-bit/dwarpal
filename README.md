@@ -47,7 +47,7 @@ Everything runs on your own computer. Dwarpal is one small file and needs only P
 
 [![Scenes from the Dwarpal film. Click to watch it with sound](docs/film.gif)](https://cdn.jsdelivr.net/gh/vaibhavjoshi00110-bit/dwarpal@main/docs/dwarpal-film.mp4)
 
-[Watch the full film with sound](https://cdn.jsdelivr.net/gh/vaibhavjoshi00110-bit/dwarpal@main/docs/dwarpal-film.mp4) (82 seconds), or [download it](https://github.com/vaibhavjoshi00110-bit/dwarpal/raw/main/docs/dwarpal-film.
+[Watch the full film with sound](https://cdn.jsdelivr.net/gh/vaibhavjoshi00110-bit/dwarpal@main/docs/dwarpal-film.mp4) (82 seconds), or [download it](https://github.com/vaibhavjoshi00110-bit/dwarpal/raw/main/docs/dwarpal-film.mp4). Footage: Intel IoT DevKit (CC BY 4.0, edited). Imagery: NASA, USDA NAIP. Some scenes are dramatised.
 
 ## Quick start
 
